@@ -4,7 +4,7 @@ title:  "Briggs Lab awarded $6M NSF grant for biomining, AI project"
 author: "Keenan J. Britt"
 description: "Earlier this semester, the National Science Foundation (NSF) awarded $6 million to a project lead by UAA’s Brandon Briggs, Ph.D., titled Transformative Bioprocessing and AI-Driven Frameworks for Sustainable Critical Mineral Recovery."
 image: /docs/assets/images/AI_meta.jpg
-date:   2026-11-02 01:06:33 +0000
+date:   2026-11-20 01:06:33 +0000
 category: ai
 tags: ai
 ---
