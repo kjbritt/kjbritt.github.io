@@ -7,7 +7,7 @@ image: /docs/assets/images/Cybersecurity_meta.jpg
 date:   2026-12-21 01:06:33 +0000
 category: cybersecurity
 tags: cybersecurity
-published: false
+published: true
 ---
 {% include breadcrumbs.html %}
 
@@ -23,13 +23,30 @@ Having a portfolio to showcase your work can definitely make you a much stronger
 
 ## Projects by course
 
+### Foundations of Cybersecurity
+
+The first course in the series introduces basic cybersecurity concepts. The portfolio project for the course is to create a professional statement that "briefly explains who you are and what you are passionate about."
+
+Taking time to write out a professional statement is a good example of a soft skill this series covers. Having tech skills _plus_ writing/communication skills will set you apart from job applicants who only have the tech skills.
+
+A professional statement doesn't have that much value as a portfolio piece, in of itself, it can form the basis of a cover letter for any future job applications. Having a well-written, thoughtful cover letter to introduce yourself will give you an advantage over other applicants using generic, AI-generated-slop cover letters - at least if you have a human reading your cover letter (one can only hope).
+
+A Google doc outline for the professional statement is [available here](https://docs.google.com/document/d/12fvZXSrCHs2cE9GUNkc0ypfCb77QdKVFnofQ4aBuxFU/template/preview). 
+
 ### Automate Cybersecurity Tasks with Python
 
 The series' course on Python gradually introduces key concepts in Python programming from an absolute beginner level. I have a more detailed [review of the course available here](https://kjbritt.github.io/python/2026/11/01/python-cyber-course.html).
 
 The course introduces learners to Python with simple steps and examples, explaining concepts like variables, loops, control structures and other programming fundamentals. Gradually, these concepts are used to piece together complete scripts, one of which can be used as a portfolio project.
 
+The Python script for the portfolio project needs to:
+- Open a txt file that contains an allow-list of IP addresses for employees in a company that are allowed to access restricted network
+- Read the txt file and convert the information into a string to iterate over
+- Remove an IP addresses that are on an a remove list.
 
+The course provivdes an outline for an algorithm to complete the project in this [Google doc template](https://docs.google.com/document/d/1-Q-6rek0szuKKyRs_AAK5ro7cdmVlJD0yW2hpufvnfc/template/preview?resourcekey=0-XV3nkFwTldiFYpmrae81xw). 
+
+Having a Python script in your GitHub repositories is definitely a stronger portfolio piece than a certificate from an online Python course. That being said, you can make your portfolio stronger by taking the skills you developed in the course and developing other scripts to solve everyday problems you face in the jobplace. 
 
 
 ## Related news
