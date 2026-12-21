@@ -16,7 +16,6 @@ I'm an Alaska-based science journalist, web developer and destination marketing 
 
 ### Programming
 
-- [Become a JavaScript Developer](https://www.linkedin.com/learning/certificates/1fddc98f317b2546b89ccf5f6a850bd2f502198d004ecc70ba2e1fd167ba8cf8?trk=share_certificate), LinkedIn Learning, 2026
 - [Django for Everybody](https://coursera.org/share/126e43727b6f885edf58071265c8f812), University of Michigan, 2023
 - [PostgreSQL for Everybody](https://www.coursera.org/account/accomplishments/specialization/FZG7GFBU45CT), University of Michigan, 2021
 - [Web Design for Everybody](https://coursera.org/share/5bc24eb277e8bc855ff4ec8036adb282), University of Michigan, 2021
@@ -31,6 +30,7 @@ I'm an Alaska-based science journalist, web developer and destination marketing 
 
 ### Information Technology
 
+- [Google Cybersecurity](https://www.coursera.org/account/accomplishments/professional-cert/certificate/2P1GQO3JLJXY), Google, 2026
 - [Internet History, Technology, and Security](https://www.coursera.org/account/accomplishments/verify/YB9KGF74ZHGH), University of Michigan, 2019 
 - [IT Fundamentals for Cybersecurity](https://www.coursera.org/account/accomplishments/specialization/79YHSCN3SCFN), IBM, 2019
 - [Google IT Support](https://www.coursera.org/account/accomplishments/specialization/66N3PDYHRK5M), Google, 2019
