@@ -11,7 +11,7 @@ published: false
 ---
 {% include breadcrumbs.html %}
 
-There are plenty of courses available on the web that offer (or claim to offer) the essential skills in cybersecurity. The Google Cybersecurity professional certificate program, available on Coursera, is no different. It offers training in both "hard" tech skills like SQL, Linux and Python basics, as well as "soft" skills like communication, documentation and interpreting policies.
+There are plenty of courses available on the web that offer (or claim to offer) the essential skills in cybersecurity. The [Google Cybersecurity Professional Certificate](https://www.coursera.org/professional-certificates/google-cybersecurity) program, available online via Coursera, is no different. It offers training in both "hard" tech skills like SQL, Linux and Python basics, as well as "soft" skills like communication, documentation and interpreting policies.
 
 One feature that sets Google's cybersecurity program apart from the field is that it helps learners build a portfolio that they can use to showcase the skills they've learned to potential employers.
 
