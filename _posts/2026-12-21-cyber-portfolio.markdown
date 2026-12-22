@@ -33,6 +33,16 @@ A professional statement doesn't have that much value as a portfolio piece, in o
 
 A Google doc outline for the professional statement is [available here](https://docs.google.com/document/d/12fvZXSrCHs2cE9GUNkc0ypfCb77QdKVFnofQ4aBuxFU/template/preview). 
 
+### Connect and Protect: Networks and Network Security
+
+The third course in the series covers computer networking concepts. While the material in the course modules is fairly technical, the portfolio project is actually a writing piece.
+
+The course prompts you with an imagined scenario where you are completing an incident report for a company that suffered a Denial-of-Service attack. Learners are expected to use the scenario details to complete a report explaining what happened, how it happened, and to recommend future steps for recovery and prevention. 
+
+The course provides an [example template of an incident report analysis](https://docs.google.com/document/d/11eTIo1igTRFrY279DG9tHTO3tB3bugSGyknZxsvY5vI/template/preview?resourcekey=0-97MA-eOwoGtqcfqky0vjmg) of another fictional scenario in which a company suffered a data breach. Learners can use the example to model the report for their portfolio.
+
+Learning to complete reports and work with templates like these can be a helpful skill in your career, even outside of cybersecurity roles. You could just as easily use a similar to explain why a marketing campaign or sales drive did or did not work and recommend future steps. 
+
 ### Automate Cybersecurity Tasks with Python
 
 The series' course on Python gradually introduces key concepts in Python programming from an absolute beginner level. I have a more detailed [review of the course available here](https://kjbritt.github.io/python/2026/11/01/python-cyber-course.html).
