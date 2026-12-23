@@ -34,11 +34,23 @@ Having a portfolio to showcase your work can definitely make you a much stronger
 
 ### Connect and Protect: Networks and Network Security
 
+The third course in the series covers computer networking concepts. While the material in the course modules is fairly technical, the portfolio project is actually a writing piece.
 
-  <p>The third course in the series covers computer networking concepts. While the material in the course modules is fairly technical, the portfolio project is actually a writing piece.</p>
-  <p>The course prompts you with an imagined scenario where you are completing an incident report for a company that suffered a Denial-of-Service attack. Learners are expected to use the scenario details to complete a report explaining what happened, how it happened, and to recommend future steps for recovery and prevention.</p>
-  <p>The course provides an <a href="https://docs.google.com/document/d/11eTIo1igTRFrY279DG9tHTO3tB3bugSGyknZxsvY5vI/template/preview?resourcekey=0-97MA-eOwoGtqcfqky0vjmg">example template of an incident report analysis of another fictional scenario in which a company suffered a data breach. Learners can use the example to model the report for their portfolio.</a></p>
-  <p>Learning to complete reports and work with templates like these can be a helpful skill in your career, even outside of cybersecurity roles. You could just as easily use a similar to explain why a marketing campaign or sales drive did or did not work and recommend future steps.</p>
+The course prompts you with an imagined scenario where you are completing an incident report for a company that suffered a Denial-of-Service attack. Learners are expected to use the scenario details to complete a report explaining what happened, how it happened, and to recommend future steps for recovery and prevention.
+
+The course provides an <a href="https://docs.google.com/document/d/11eTIo1igTRFrY279DG9tHTO3tB3bugSGyknZxsvY5vI/template/preview?resourcekey=0-97MA-eOwoGtqcfqky0vjmg">example template of an incident report analysis</a> of another fictional scenario in which a company suffered a data breach. Learners can use the example to model the report for their portfolio.
+
+Learning to complete reports and work with templates like these can be a helpful skill in your career, even outside of cybersecurity roles. You could just as easily use a similar to explain why a marketing campaign or sales drive did or did not work and recommend future steps.
+
+### Tools of the Trade: Linux and SQL
+
+The fourth course covers the basics of writing Linux commands and SQL queries, though the portfolio project focuses on just SQL. 
+
+The training modules for the SQL section of the course focus on learning to write basic SQL queries, and explicitly avoid more advanced topics like relational database design. The course explains that "creating your own database from scratch is a lot like building a car instead of just learning how to drive one."
+
+However, the course does offer labs in a virtual environment where learners can query an existing database for information. In the labs, learners are asked perform tasks like finding all log in attempts made outside of the United States, and coached to transform these questions into actual queries like <code>SELECT * from log_in_attempts WHERE country != ‘USA’;</code>.
+
+The portfolio assignment for this course has learners write out a series of SQL queries for different tasks in a Google Doc and then explain in their own words what the queries mean. 
 
 ### Automate Cybersecurity Tasks with Python
 
