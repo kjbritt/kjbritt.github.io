@@ -21,17 +21,15 @@ The first course in the series explains the reasoning for developing the portfol
 
 Having a portfolio to showcase your work can definitely make you a much stronger candidate that someone who just has a PDF certificate of completion. But what exactly are these portfolio projects the series offers? Are they actually worth the time? You'll have to decide for yourself, but I provided my thoughts below. 
 
-## Projects by course
+## Projects by course 
 
-### Foundations of Cybersecurity
-
-The first course in the series introduces basic cybersecurity concepts. The portfolio project for the course is to create a professional statement that "briefly explains who you are and what you are passionate about."
-
-Taking time to write out a professional statement is a good example of a soft skill this series covers. Having tech skills _plus_ writing/communication skills will set you apart from job applicants who only have the tech skills.
-
-A professional statement doesn't have that much value as a portfolio piece, in of itself, it can form the basis of a cover letter for any future job applications. Having a well-written, thoughtful cover letter to introduce yourself will give you an advantage over other applicants using generic, AI-generated-slop cover letters - at least if you have a human reading your cover letter (one can only hope).
-
-A Google doc outline for the professional statement is [available here](https://docs.google.com/document/d/12fvZXSrCHs2cE9GUNkc0ypfCb77QdKVFnofQ4aBuxFU/template/preview). 
+<details>
+  <summary><h3>Foundations of Cybersecurity</h3></summary>
+  <p>The first course in the series introduces basic cybersecurity concepts. The portfolio project for the course is to create a professional statement that "briefly explains who you are and what you are passionate about."</p>
+  <p>Taking time to write out a professional statement is a good example of a soft skill this series covers. Having tech skills _plus_ writing/communication skills will set you apart from job applicants who only have the tech skills.</p>
+  <p>A professional statement doesn't have that much value as a portfolio piece, in of itself, it can form the basis of a cover letter for any future job applications. Having a well-written, thoughtful cover letter to introduce yourself will give you an advantage over other applicants using generic, AI-generated-slop cover letters - at least if you have a human reading your cover letter (one can only hope).</p>
+  <p>A Google doc outline for the professional statement is <a href="https://docs.google.com/document/d/12fvZXSrCHs2cE9GUNkc0ypfCb77QdKVFnofQ4aBuxFU/template/preview">available here</a>.</p>
+</details>
 
 ### Connect and Protect: Networks and Network Security
 
