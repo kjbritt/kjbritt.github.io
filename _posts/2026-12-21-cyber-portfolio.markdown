@@ -25,23 +25,20 @@ Having a portfolio to showcase your work can definitely make you a much stronger
 
 ### Foundations of Cybersecurity
 
-<details>
-  <summary>Click to expand</summary>
+
   <p>The first course in the series introduces basic cybersecurity concepts. The portfolio project for the course is to create a professional statement that "briefly explains who you are and what you are passionate about."</p>
   <p>Taking time to write out a professional statement is a good example of a soft skill this series covers. Having tech skills _plus_ writing/communication skills will set you apart from job applicants who only have the tech skills.</p>
   <p>A professional statement doesn't have that much value as a portfolio piece, in of itself, it can form the basis of a cover letter for any future job applications. Having a well-written, thoughtful cover letter to introduce yourself will give you an advantage over other applicants using generic, AI-generated-slop cover letters - at least if you have a human reading your cover letter (one can only hope).</p>
   <p>A Google doc outline for the professional statement is <a href="https://docs.google.com/document/d/12fvZXSrCHs2cE9GUNkc0ypfCb77QdKVFnofQ4aBuxFU/template/preview">available here</a>.</p>
-</details>
+
 
 ### Connect and Protect: Networks and Network Security
 
-<details>
-  <summary>Click to expand</summary>
+
   <p>The third course in the series covers computer networking concepts. While the material in the course modules is fairly technical, the portfolio project is actually a writing piece.</p>
   <p>The course prompts you with an imagined scenario where you are completing an incident report for a company that suffered a Denial-of-Service attack. Learners are expected to use the scenario details to complete a report explaining what happened, how it happened, and to recommend future steps for recovery and prevention.</p>
   <p>The course provides an <a href="https://docs.google.com/document/d/11eTIo1igTRFrY279DG9tHTO3tB3bugSGyknZxsvY5vI/template/preview?resourcekey=0-97MA-eOwoGtqcfqky0vjmg">example template of an incident report analysis of another fictional scenario in which a company suffered a data breach. Learners can use the example to model the report for their portfolio.</a></p>
   <p>Learning to complete reports and work with templates like these can be a helpful skill in your career, even outside of cybersecurity roles. You could just as easily use a similar to explain why a marketing campaign or sales drive did or did not work and recommend future steps.</p>
-</details>
 
 ### Automate Cybersecurity Tasks with Python
 
