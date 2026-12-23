@@ -21,15 +21,19 @@ The first course in the series explains the reasoning for developing the portfol
 
 Having a portfolio to showcase your work can definitely make you a much stronger candidate that someone who just has a PDF certificate of completion. But what exactly are these portfolio projects the series offers? Are they actually worth the time? You'll have to decide for yourself, but I provided my thoughts below. 
 
+Note: the specialization contains nine courses, though only the first 7 have portfolio projects. 
+
 ## Projects by course 
 
 ### Foundations of Cybersecurity
 
+The first course in the series introduces basic cybersecurity concepts. The portfolio project for the course is to create a professional statement that "briefly explains who you are and what you are passionate about."
 
-  <p>The first course in the series introduces basic cybersecurity concepts. The portfolio project for the course is to create a professional statement that "briefly explains who you are and what you are passionate about."</p>
-  <p>Taking time to write out a professional statement is a good example of a soft skill this series covers. Having tech skills _plus_ writing/communication skills will set you apart from job applicants who only have the tech skills.</p>
-  <p>A professional statement doesn't have that much value as a portfolio piece, in of itself, it can form the basis of a cover letter for any future job applications. Having a well-written, thoughtful cover letter to introduce yourself will give you an advantage over other applicants using generic, AI-generated-slop cover letters - at least if you have a human reading your cover letter (one can only hope).</p>
-  <p>A Google doc outline for the professional statement is <a href="https://docs.google.com/document/d/12fvZXSrCHs2cE9GUNkc0ypfCb77QdKVFnofQ4aBuxFU/template/preview">available here</a>.</p>
+Taking time to write out a professional statement is a good example of a soft skill this series covers. Having tech skills _plus_ writing/communication skills will set you apart from job applicants who only have the tech skills.
+
+A professional statement doesn't have that much value as a portfolio piece, in of itself, it can form the basis of a cover letter for any future job applications. Having a well-written, thoughtful cover letter to introduce yourself will give you an advantage over other applicants using generic, AI-generated-slop cover letters - at least if you have a human reading your cover letter (one can only hope).
+
+A Google doc outline for the professional statement is <a href="https://docs.google.com/document/d/12fvZXSrCHs2cE9GUNkc0ypfCb77QdKVFnofQ4aBuxFU/template/preview">available here</a>.
 
 
 ### Connect and Protect: Networks and Network Security
@@ -51,6 +55,8 @@ The training modules for the SQL section of the course focus on learning to writ
 However, the course does offer labs in a virtual environment where learners can query an existing database for information. In the labs, learners are asked perform tasks like finding all log in attempts made outside of the United States, and coached to transform these questions into actual queries like <code>SELECT * from log_in_attempts WHERE country != ‘USA’;</code>.
 
 The portfolio assignment for this course has learners write out a series of SQL queries for different tasks in a Google Doc and then explain in their own words what the queries mean. 
+
+In my opinion, this is probably one of the least valuable portfolio projects in the specialization, as basic SQL queries are fairly simple to learn. That being said, the act of writing out and explaining what these queries mean is a valuable task for beginner to solidify their knowledge on a new topic.
 
 ### Automate Cybersecurity Tasks with Python
 
