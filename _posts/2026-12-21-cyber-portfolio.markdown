@@ -88,6 +88,10 @@ In my opinion, this is probably one of the least valuable portfolio projects in 
 
 This section of the program tasks learners with creating a vulnerability assessment report for a small business. A [template for the report](https://docs.google.com/document/d/1GYQchjHbuWYhl1VLb6jBuCJRsXSDjc9msoOAQPxq_wQ/template/preview) is provided as a Google Doc. 
 
+<h3 id="assetscontent">Sound the Alarm: Detection and Response</h3>
+
+The sixth course's portfolio project asks learners to "review the details of a security incident and document the incident using your incident handler's journal."
+
 <h3 id="pythoncontent">Automate Cybersecurity Tasks with Python</h3>
 
 The series' course on Python gradually introduces key concepts in Python programming from an absolute beginner level. I have a more detailed [review of the course available here](https://kjbritt.github.io/python/2026/11/01/python-cyber-course.html).
