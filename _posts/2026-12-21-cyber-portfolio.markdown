@@ -32,6 +32,8 @@ Note: the specialization contains nine courses, though only the first 7 have por
 	<li><a href="#playitsafecontent">Play It Safe: Manage Security Risks</a></li>
 	<li><a href="#connectcontent">Connect and Protect: Networks and Network Security</a></li>
 	<li><a href="#toolscontent">Tools of the Trade: Linux and SQL</a></li>
+    <li><a href="#assetscontent">Assets, Threats and Vulnerabilities</a></li>
+    <li><a href="#soundcontent">Sound the Alarm: Detection and Response</a></li>
     <li><a href="#pythoncontent">Automate Cybersecurity Tasks with Python</a></li>
 </ul>
 
@@ -80,6 +82,11 @@ However, the course does offer labs in a virtual environment where learners can 
 The portfolio assignment for this course has learners write out a series of SQL queries for different tasks in a Google Doc and then explain in their own words what the queries mean. 
 
 In my opinion, this is probably one of the least valuable portfolio projects in the specialization, as basic SQL queries are fairly simple to learn. That being said, the act of writing out and explaining what these queries mean is a valuable task for beginner to solidify their knowledge on a new topic.
+
+<h3 id="assetscontent">Assets, Threats and Vulnerabilities
+</h3>
+
+This section of the program tasks learners with creating a vulnerability assessment report for a small business. A [template for the report](https://docs.google.com/document/d/1GYQchjHbuWYhl1VLb6jBuCJRsXSDjc9msoOAQPxq_wQ/template/preview) is provided as a Google Doc. 
 
 <h3 id="pythoncontent">Automate Cybersecurity Tasks with Python</h3>
 
