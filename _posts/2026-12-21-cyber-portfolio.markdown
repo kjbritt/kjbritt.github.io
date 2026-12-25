@@ -1,8 +1,8 @@
 ---
 layout: post
-title:  "Building your portfolio with Google Cybersecurity"
+title:  "Building your portfolio with Google's Cybersecurity certificate program"
 author: "Keenan J. Britt"
-description: "Is the course worth it?"
+description: "Lots of courses offer a certificate of completion. This one offers a portfolio, too."
 image: /docs/assets/images/Cybersecurity_meta.jpg
 date:   2026-12-21 01:06:33 +0000
 category: cybersecurity
@@ -18,6 +18,8 @@ One feature that sets Google's cybersecurity program apart from the field is tha
 The first course in the series explains the reasoning for developing the portfolio:
 
 >"Throughout this certificate program, you will have multiple opportunities to develop a professional cybersecurity portfolio to showcase your security skills and knowledge. Cybersecurity professionals use portfolios to demonstrate their security education, skills and knowledge. Professionals typically use portfolios when they apply for jobs to show potential employers that they are passionate about their work and can do the job they are applying for."
+
+Learners are recommned to keep their portfolio organized online through something like a Google Drive folder or GitHub repository. 
 
 Having a portfolio to showcase your work can definitely make you a much stronger candidate that someone who just has a PDF certificate of completion. But what exactly are these portfolio projects the series offers? Are they actually worth the time? You'll have to decide for yourself, but I provided my thoughts below. 
 
@@ -35,6 +37,19 @@ A professional statement doesn't have that much value as a portfolio piece, in o
 
 A Google doc outline for the professional statement is <a href="https://docs.google.com/document/d/12fvZXSrCHs2cE9GUNkc0ypfCb77QdKVFnofQ4aBuxFU/template/preview">available here</a>.
 
+### Play It Safe: Manage Security Risks
+
+The portfolio project for the next course in the program is to complete an "internal security audit" for Botium Toys, a fictional toy company. 
+
+The course provides links to Botium Toys' [Scope, goals, and risk assessment report](https://docs.google.com/document/d/1s2u_RuhRAI40JSh-eZHvaFsV1ZMxcNSWXifHDTOsgFc/template/preview#heading=h.evidx83t54sc) and a document on [control categories](https://docs.google.com/document/d/1HsIw5HNDbRXzW7pmhPLsK06B7HF-KMifENO_TlccbSU/template/preview) for learners to review. They are then tasked with completing a yes-or-no [checklist for controls and compliance](https://docs.google.com/document/d/10NoXfyE3ZSiHFqiTE0fINL3xdPvTZq0j0VwnFEM0N3g/template/preview#heading=h.87tykp1u0l36) for the learner to complete. 
+
+This project is a good experience for learners to experience deciphering and working with compliance documents (which has many, many applications in fields well outside of cybersecurity). Unfortunately simply checking 'yes' or 'no' on a checksheet doesn't make for a very impressive portfolio piece.
+
+However, the bottom of the checklist contains an additional, optional activity where learners can:
+
+>provide recommendations, related to controls and/or compliance needs, that your IT manager could communicate to stakeholders to reduce risks to assets and improve Botium Toys’ security posture.
+
+Writing a clear and professional report like this would be a much stronger portfolio activity. I would recommend learners to take the time to complete this optional activity if their looking to build a serious portfolio.
 
 ### Connect and Protect: Networks and Network Security
 
