@@ -27,7 +27,15 @@ Note: the specialization contains nine courses, though only the first 7 have por
 
 ## Projects by course 
 
-### Foundations of Cybersecurity
+<ul>
+	<li><a href="#foundationscontent">Foundations of Cybersecurity</a></li>
+	<li><a href="#playitsafecontent">Play It Safe: Manage Security Risks</a></li>
+	<li><a href="#connectcontent">Connect and Protect: Networks and Network Security</a></li>
+	<li><a href="#toolscontent">Tools of the Trade: Linux and SQL</a></li>
+    <li><a href="#pythoncontent">Automate Cybersecurity Tasks with Python</a></li>
+</ul>
+
+<h3 id="foundationscontent">Foundations of Cybersecurity</h3>
 
 The first course in the series introduces basic cybersecurity concepts. The portfolio project for the course is to create a professional statement that "briefly explains who you are and what you are passionate about."
 
@@ -37,7 +45,7 @@ A professional statement doesn't have that much value as a portfolio piece, in o
 
 A Google doc outline for the professional statement is <a href="https://docs.google.com/document/d/12fvZXSrCHs2cE9GUNkc0ypfCb77QdKVFnofQ4aBuxFU/template/preview">available here</a>.
 
-### Play It Safe: Manage Security Risks
+<h3 id="playitsafecontent">Play It Safe: Manage Security Risks</h3>
 
 The portfolio project for the next course in the program is to complete an "internal security audit" for Botium Toys, a fictional toy company. 
 
@@ -51,7 +59,7 @@ However, the bottom of the checklist contains an additional, optional activity w
 
 Writing a clear and professional report like this would be a much stronger portfolio activity. I would recommend learners to take the time to complete this optional activity if their looking to build a serious portfolio.
 
-### Connect and Protect: Networks and Network Security
+<h3 id="connectcontent">Connect and Protect: Networks and Network Security</h3>
 
 The third course in the series covers computer networking concepts. While the material in the course modules is fairly technical, the portfolio project is actually a writing piece.
 
@@ -61,7 +69,7 @@ The course provides an <a href="https://docs.google.com/document/d/11eTIo1igTRFr
 
 Learning to complete reports and work with templates like these can be a helpful skill in your career, even outside of cybersecurity roles. You could just as easily use a similar to explain why a marketing campaign or sales drive did or did not work and recommend future steps.
 
-### Tools of the Trade: Linux and SQL
+<h3 id="toolscontent">Tools of the Trade: Linux and SQL</h3>
 
 The fourth course covers the basics of writing Linux commands and SQL queries, though the portfolio project focuses on just SQL. 
 
@@ -73,7 +81,7 @@ The portfolio assignment for this course has learners write out a series of SQL 
 
 In my opinion, this is probably one of the least valuable portfolio projects in the specialization, as basic SQL queries are fairly simple to learn. That being said, the act of writing out and explaining what these queries mean is a valuable task for beginner to solidify their knowledge on a new topic.
 
-### Automate Cybersecurity Tasks with Python
+<h3 id="pythoncontent">Automate Cybersecurity Tasks with Python</h3>
 
 The series' course on Python gradually introduces key concepts in Python programming from an absolute beginner level. I have a more detailed [review of the course available here](https://kjbritt.github.io/python/2026/11/01/python-cyber-course.html).
 
