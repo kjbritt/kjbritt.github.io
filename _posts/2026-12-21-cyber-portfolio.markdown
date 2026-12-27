@@ -92,6 +92,17 @@ This section of the program tasks learners with creating a vulnerability assessm
 
 The sixth course's portfolio project asks learners to "review the details of a security incident and document the incident using your incident handler's journal."
 
+The prompt instructs users record the "5 W's" of the fictional security incident, and document:
+
+- "Who caused the incident?"
+- "What happened?"
+- "When did the incident occur?"
+- "Where did the incident happen?"
+- and "Why did the incident happen?"
+
+This project is another example of a valuable, and widely transferable, soft skill that the series helps learners develop. Learning the journalistic 5 W's is essential for documenting security incidents, but is an essential skill for almost every form of professional writing. 
+
+
 <h3 id="pythoncontent">Automate Cybersecurity Tasks with Python</h3>
 
 The series' course on Python gradually introduces key concepts in Python programming from an absolute beginner level. I have a more detailed [review of the course available here](https://kjbritt.github.io/python/2026/11/01/python-cyber-course.html).
