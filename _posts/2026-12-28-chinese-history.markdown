@@ -13,7 +13,9 @@ published: false
 
 <iframe width="560" height="315" src="https://www.youtube.com/embed/QkHh6Y2vrHg?si=w1rJfzwP_sRGuXSS" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
-I've spent a lot time digginer deep into the history and culture of ancient civilizations from around the world, but one area that has always eluded me is ancient China. 
+I've spent a lot time digginer deep into the history and culture of ancient civilizations from around the world, but one area that has always eluded me is ancient China. As an early new year's resolution, I decided to finally dive deep into ancient China, following two free, online courses from top-notch institutions.
+
+
 
 ## Related news
 
