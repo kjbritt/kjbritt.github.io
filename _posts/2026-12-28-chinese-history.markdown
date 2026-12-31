@@ -1,12 +1,12 @@
 ---
 layout: post
-title:  "Learning ancient Chinese archaeology and philosophy with Harvard and MIT"
+title:  "Learning ancient Chinese history, archaeology and philosophy for free with Harvard and MIT"
 author: "Keenan J. Britt"
 description: "These free online courses introduce ancient Chinese history, archaeology and philosophy."
 image: /docs/assets/images/History_meta.jpg
 date:   2026-12-28 01:06:33 +0000
 category: history
-tags: history
+tags: history archaeology philosophy
 published: true
 ---
 {% include breadcrumbs.html %}
