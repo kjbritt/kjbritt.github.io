@@ -7,7 +7,7 @@ image: /docs/assets/images/History_meta.jpg
 date:   2026-12-28 01:06:33 +0000
 category: history
 tags: history
-published: false
+published: true
 ---
 {% include breadcrumbs.html %}
 
@@ -47,7 +47,21 @@ The text book "Early China: A Social and Cultural History" by Li Feng, another a
 
 <iframe width="560" height="315" src="https://www.youtube.com/embed/4wOtPOo_vlM?si=X8yy2D4OkeWQCOsa" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
+The HarvardX course provided extensive coverage of the Chinese philosophers of the Warring States period, with Professor Bol covering philosophers like Confucius, Mencius, Han Fei and Sunzi in short videos.
 
+The course also contains three, 45-minute-long, guest lectures from Professor [Michael Puett](https://ealc.fas.harvard.edu/people/michael-puett) on the Daoist philosophers Laozi and Zhuangzi. One of the lectures, on Zhuangzi's relation to Confucius, is freely available on YouTube.
+
+The MIT course's readings include links to online dual Chinese-English texts of the works of the philosophers:
+
+- Confucius
+- Mencius
+- Xunzi
+- Laozi
+- Zhuangzi
+- Han Feizi
+- Mozi
+
+Altogether, these resources provide a solid introduction to ancient Chinese philosophy. 
 
 
 ## Related news
